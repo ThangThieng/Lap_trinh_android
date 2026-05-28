@@ -1,0 +1,43 @@
+// EngMastery — Firestore Security Rules
+//
+// Cách áp dụng:
+// 1. Mở Firebase Console → Firestore Database → Rules
+// 2. Copy-paste toàn bộ nội dung file này vào editor
+// 3. Bấm "Publish"
+//
+// PRODUCTION MODE — Yêu cầu xác thực, chỉ chủ sở hữu truy cập dữ liệu cá nhân.
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ══════════════════════════════════════════════════════════════════
+    // PRODUCTION RULES — Yêu cầu xác thực cho dữ liệu người dùng
+    // ══════════════════════════════════════════════════════════════════
+
+    // Nội dung học (questions, passages, lessons) — Public read
+    match /questions/{questionId} {
+      allow read:  if true;
+      allow write: if false;
+    }
+
+    match /passages/{passageId} {
+      allow read:  if true;
+      allow write: if false;
+    }
+
+    match /lessons/{lessonId} {
+      allow read:  if true;
+      allow write: if false;
+    }
+
+    // User data — Chỉ chủ sở hữu truy cập
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+
+      match /history/{historyId} {
+        allow read, write: if request.auth != null && request.auth.uid == userId;
+      }
+    }
+  }
+}

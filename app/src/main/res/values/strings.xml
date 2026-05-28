@@ -1,0 +1,135 @@
+<resources>
+    <!-- App Info -->
+    <string name="app_name">EngMastery</string>
+    <string name="app_slogan">English Learning Platform</string>
+    <string name="english_learning_platform">English Learning Platform</string>
+    <string name="learn_practice_excel">Learn · Practice · Excel</string>
+    <string name="design_by">Design by Team 20</string>
+
+    <!-- Bottom Navigation -->
+
+    
+    <string name="home">Trang chủ</string>
+    <string name="study">Học tập</string>
+    <string name="history">Lịch sử thi</string>
+    <string name="profile">Cá nhân</string>
+
+    <!-- Auth -->
+    <string name="welcome_back">Chào mừng trở lại!</string>
+    <string name="email">Email</string>
+    <string name="name">Họ và tên</string>
+    <string name="password">Mật khẩu</string>
+    <string name="confirm_password">Xác nhận mật khẩu</string>
+    <string name="login">Đăng nhập</string>
+    <string name="sign_up">Đăng ký</string>
+    <string name="forgot_password">Quên mật khẩu?</string>
+    <string name="dont_have_account">Chưa có tài khoản?</string>
+    <string name="already_have_account">Đã có tài khoản?</string>
+    <string name="sign_in_with_google">Đăng nhập bằng Google</string>
+    <string name="show_password">Hiển thị mật khẩu</string>
+
+    <!-- Registration Messages -->
+    <string name="registration_success">Đăng ký thành công! Vui lòng đăng nhập.</string>
+    <string name="registration_failed">Đăng ký thất bại: %1$s</string>
+    <string name="error_email_already_in_use">Email này đã được sử dụng bởi một tài khoản khác</string>
+    <string name="error_firebase_config">Vui lòng bật Email/Password trong Firebase Console</string>
+    <string name="error_firestore_save">Đã tạo tài khoản nhưng không thể lưu thông tin hồ sơ</string>
+    <string name="error_invalid_name">Vui lòng nhập họ tên</string>
+    <string name="error_invalid_email">Vui lòng nhập email</string>
+    <string name="error_invalid_password">Mật khẩu phải ít nhất 6 ký tự</string>
+    <string name="error_password_mismatch">Mật khẩu xác nhận không khớp</string>
+
+    <!-- Login Messages -->
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="login_failed">Đăng nhập thất bại: %1$s</string>
+    <string name="google_sign_in_success">Đăng nhập Google thành công!</string>
+    <string name="google_sign_in_failed">Đăng nhập Google thất bại</string>
+    <string name="error_user_not_found">Tài khoản không tồn tại</string>
+    <string name="error_wrong_password">Email hoặc mật khẩu không chính xác</string>
+    <string name="error_enter_password">Vui lòng nhập mật khẩu</string>
+
+    <!-- Forgot Password Messages -->
+    <string name="reset_password_success">Đã gửi link đặt lại mật khẩu vào email của bạn</string>
+    <string name="reset_password_failed">Gửi link thất bại: %1$s</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password_title">Quên mật khẩu</string>
+    <string name="forgot_password_instruction">Nhập email để nhận link đặt lại mật khẩu</string>
+    <string name="email_hint">Email của bạn</string>
+    <string name="btn_send_reset_link">Gửi link đặt lại mật khẩu</string>
+    <string name="back_to_login">Quay lại đăng nhập</string>
+
+    <!-- Quiz -->
+    <string name="title_quiz">Thi trắc nghiệm</string>
+    <string name="quiz_time_left">Thời gian còn lại: %1$d giây</string>
+    <string name="quiz_submit">Nộp bài</string>
+    <string name="quiz_correct">Đúng</string>
+    <string name="quiz_wrong">Sai</string>
+
+    <!-- Profile -->
+    <string name="logout">Đăng xuất</string>
+    <string name="profile_stats_quizzes">Bài đã thi</string>
+    <string name="profile_stats_best_score">Điểm cao nhất</string>
+    <string name="profile_stats_total_points">Tổng điểm</string>
+    <string name="profile_stats_quizzes_taken">Số bài đã thi</string>
+    <string name="profile_stats_rank">Xếp hạng</string>
+    <string name="profile_section_statistics">Thống kê</string>
+    <string name="profile_section_settings">Cài đặt</string>
+    <string name="profile_edit">Chỉnh sửa hồ sơ</string>
+    <string name="profile_change_password">Đổi mật khẩu</string>
+    <string name="profile_about_us">Giới thiệu</string>
+    <string name="about_us_content">EngMastery – English Learning Platform\nPhiên bản 1.0.0\n\nỨng dụng học tiếng Anh toàn diện với các kỹ năng Reading, Writing, Vocabulary, Grammar, Listening và Speaking.\n\nDesign by Team 20</string>
+
+    <!-- Edit Profile Screen -->
+    <string name="edit_profile_title">Chỉnh sửa hồ sơ</string>
+    <string name="personal_information">Thông tin cá nhân</string>
+    <string name="full_name">Họ và tên</string>
+    <string name="hint_full_name">Họ và tên</string>
+    <string name="date_of_birth">Ngày sinh</string>
+    <string name="gender">Giới tính</string>
+    <string name="gender_male">Nam</string>
+    <string name="gender_female">Nữ</string>
+    <string name="gender_other">Khác</string>
+    <string name="btn_save">Lưu</string>
+    <string name="profile_updated_success">Cập nhật hồ sơ thành công</string>
+    <string name="profile_updated_failed">Cập nhật hồ sơ thất bại</string>
+    <string name="error_name_empty">Vui lòng nhập họ tên</string>
+    <string name="avatar_updated">Đã cập nhật ảnh đại diện</string>
+    <string name="avatar_update_failed">Cập nhật ảnh đại diện thất bại</string>
+    <string name="select_date">Chọn ngày sinh</string>
+
+    <!-- Change Password Screen -->
+    <string name="change_password_title">Đổi mật khẩu</string>
+    <string name="hint_old_password">Mật khẩu cũ</string>
+    <string name="hint_new_password">Mật khẩu mới</string>
+    <string name="hint_confirm_new_password">Xác nhận mật khẩu mới</string>
+    <string name="show_password_label">Hiển thị mật khẩu</string>
+    <string name="btn_confirm">Xác nhận</string>
+    <string name="btn_cancel">Hủy</string>
+    <string name="error_old_password_empty">Vui lòng nhập mật khẩu cũ</string>
+    <string name="error_new_password_empty">Vui lòng nhập mật khẩu mới</string>
+    <string name="error_new_password_short">Mật khẩu mới phải ít nhất 6 ký tự</string>
+    <string name="error_confirm_password_empty">Vui lòng xác nhận mật khẩu mới</string>
+    <string name="error_passwords_not_match">Mật khẩu xác nhận không khớp</string>
+    <string name="error_same_password">Mật khẩu mới phải khác mật khẩu cũ</string>
+    <string name="error_wrong_old_password">Mật khẩu cũ không chính xác</string>
+    <string name="password_changed_success">Đổi mật khẩu thành công</string>
+    <string name="password_changed_failed">Đổi mật khẩu thất bại</string>
+    <string name="confirm_logout">Bạn có chắc muốn đăng xuất không?</string>
+    <string name="confirm_logout_title">Đăng xuất</string>
+
+    <!-- Empty States -->
+    <string name="empty_home">Chưa có môn học nào</string>
+    <string name="empty_history">Chưa có lịch sử thi nào</string>
+    <string name="empty_study">Chưa có bài học nào</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Không có kết nối mạng. Vui lòng kiểm tra lại.</string>
+    <string name="error_unknown">Đã xảy ra lỗi. Vui lòng thử lại sau.</string>
+
+    <!-- Misc -->
+    <string name="loading">Đang tải...</string>
+    <string name="engmastery_logo">EngMastery Logo</string>
+
+    <string name="default_web_client_id">125869660360-r4vdmgkrpbao17pi5oku7qb6brju5039.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "125869660360",
+    "project_id": "engmastery-1d227",
+    "storage_bucket": "engmastery-1d227.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125869660360:android:df249059dcb8e3ce6bedfd",
+        "android_client_info": {
+          "package_name": "vn.edu.dlu.ctk47c.engmastery"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "125869660360-r4vdmgkrpbao17pi5oku7qb6brju5039.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCATSsU2qbb3F8hdpgkKUQb7zHqmSAHnGs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "125869660360-r4vdmgkrpbao17pi5oku7qb6brju5039.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

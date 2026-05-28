@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Colors -->
+    <color name="blue_primary">#1565C0</color>
+    <color name="green_secondary">#4CAF50</color>
+    <color name="colorPrimary">#1E88E5</color>
+    <color name="colorPrimaryVariant">#1565C0</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <!-- Secondary Colors -->
+    <color name="colorSecondary">#00C853</color>
+    <color name="colorSecondaryVariant">#00B140</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <!-- Surface & Background - Đã được điều chỉnh -->
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#2D3436</color>
+    <color name="colorBackground">#F8F9FD</color> <!-- Xám xanh rất nhạt, hiện đại -->
+
+    <!-- Quiz Specific -->
+    <color name="correct_answer">#4CAF50</color>
+    <color name="wrong_answer">#F44336</color>
+    <color name="quiz_background">#F8F9FD</color>
+
+    <!-- Text Colors -->
+    <color name="gray_text">#636E72</color>
+    <color name="gray_light">#DFE6E9</color>
+
+    <!-- Edit Profile / Change Password -->
+    <color name="blue_light">#42A5F5</color>
+    <color name="blue_email_text">#BBDEFB</color>
+    <color name="orange_logout">#FF5722</color>
+    <color name="red_cancel">#F44336</color>
+    <color name="save_button_start">#1E88E5</color>
+    <color name="save_button_end">#42A5F5</color>
+    <color name="input_border">#B0BEC5</color>
+    <color name="input_border_focused">#1E88E5</color>
+
+    <!-- Subject Colors -->
+    <color name="subject_reading">#F44336</color>
+    <color name="subject_writing">#9C27B0</color>
+    <color name="subject_vocabulary">#3F51B5</color>
+    <color name="subject_grammar">#FF9800</color>
+    <color name="subject_listening">#00BCD4</color>
+    <color name="subject_speaking">#4CAF50</color>
+</resources>

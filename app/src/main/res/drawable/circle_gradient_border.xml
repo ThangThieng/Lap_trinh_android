@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/drawable/circle_gradient_border.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <gradient
+        android:type="linear"
+        android:startColor="#1565C0"
+        android:endColor="#4CAF50"
+        android:angle="135"/>
+    <size
+        android:width="160dp"
+        android:height="160dp"/>
+</shape>

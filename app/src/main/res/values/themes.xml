@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base theme -->
+    <style name="Theme.EngMastery" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorOnPrimary</item>
+        <item name="colorSecondary">@color/colorSecondary</item>
+        <item name="colorSecondaryVariant">@color/colorSecondaryVariant</item>
+        <item name="colorOnSecondary">@color/colorOnSecondary</item>
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+
+        <!-- Custom Attributes -->
+        <item name="circleImageStyle">@style/CircleImage</item>
+        <item name="answerButtonStyle">@style/AnswerButtonStyle</item>
+    </style>
+
+    <!-- Splash Screen -->
+    <style name="Theme.EngMastery.Splash" parent="Theme.EngMastery">
+        <item name="android:windowBackground">@drawable/bg_splash</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Định nghĩa ShapeAppearance cho hình tròn -->
+    <style name="ShapeAppearance.EngMastery.Circle" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+    <style name="CircleImage" parent="">
+        <item name="shapeAppearance">@style/ShapeAppearance.EngMastery.Circle</item>
+    </style>
+
+    <style name="AnswerButtonStyle" parent="Widget.Material3.Button">
+        <item name="android:backgroundTint">@color/colorSurface</item>
+        <item name="android:textColor">@color/colorOnSurface</item>
+        <item name="strokeColor">@color/colorPrimary</item>
+        <item name="strokeWidth">2dp</item>
+    </style>
+</resources>

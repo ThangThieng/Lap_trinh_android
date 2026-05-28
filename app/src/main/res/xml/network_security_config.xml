@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cho phép tải audio HTTPS từ Firebase Storage và các CDN phổ biến.
+  Không cho phép cleartext (HTTP) trừ khi anh đổi cleartextTrafficPermitted="true".
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

@@ -1,0 +1,4778 @@
+{
+  "lessons": [
+    {
+      "subjectId": "grammar",
+      "lessonId": "1",
+      "title": "Present Simple & Continuous",
+      "description": "Express habits, routines, and actions happening now.",
+      "content": "Present Simple (S + V/Vs) for habits, facts, and routines. Present Continuous (S + am/is/are + V-ing) for actions happening now or temporary actions.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "I drink coffee every morning.",
+        "Look! The baby is crying.",
+        "Water boils at 100°C."
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "grammar",
+      "lessonId": "2",
+      "title": "Past Simple",
+      "description": "Talk about completed actions in the past.",
+      "content": "Past Simple uses V-ed for regular verbs and special forms for irregular verbs (go→went, break→broke). Use 'did' for questions and negatives.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "I went to Da Lat last weekend.",
+        "She finished her homework yesterday.",
+        "Did you watch the movie last night?"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "grammar",
+      "lessonId": "3",
+      "title": "Future Forms (Will & Going to)",
+      "description": "Talk about future plans, predictions, and promises.",
+      "content": "Use 'will' for spontaneous decisions, predictions, and promises. Use 'be going to' for plans and predictions based on present evidence.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "I will call you tomorrow.",
+        "We are going to have a party.",
+        "Look at the clouds! It is going to rain."
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "grammar",
+      "lessonId": "Test",
+      "title": "Grammar Test",
+      "description": "Mixed grammar test covering all 3 lessons.",
+      "content": "Review and consolidate all grammar topics: Present Simple, Present Continuous, Past Simple, Future Forms.",
+      "order": 4,
+      "imageUrl": "",
+      "examples": [
+        "Mixed tenses",
+        "All grammar topics",
+        "15 questions"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "vocabulary",
+      "lessonId": "1",
+      "title": "Food & Drink",
+      "description": "Common vocabulary related to food and beverages.",
+      "content": "Learn essential words for ordering food, describing taste, and discussing meals.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "delicious",
+        "spicy",
+        "vegetarian",
+        "dessert"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "vocabulary",
+      "lessonId": "2",
+      "title": "Travel & Transportation",
+      "description": "Vocabulary for traveling and getting around.",
+      "content": "Master words used at airports, train stations, hotels, and on public transport.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "luggage",
+        "direct flight",
+        "round-trip",
+        "customs"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "vocabulary",
+      "lessonId": "3",
+      "title": "Work & Daily Routine",
+      "description": "Professional vocabulary for the workplace and everyday routine.",
+      "content": "Build a strong vocabulary for meetings, deadlines, commuting, and daily activities.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "overtime",
+        "deadline",
+        "commute",
+        "colleague"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "vocabulary",
+      "lessonId": "Test",
+      "title": "Vocabulary Test",
+      "description": "Mixed vocabulary test covering all 3 lessons.",
+      "content": "Review vocabulary from Food & Drink, Travel, and Work & Daily Routine.",
+      "order": 4,
+      "imageUrl": "",
+      "examples": [
+        "Mixed topics",
+        "All vocabulary",
+        "15 questions"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "reading",
+      "lessonId": "1",
+      "title": "Daily Life",
+      "description": "Read a short passage about a student's daily routine.",
+      "content": "Practice reading comprehension with a passage about Lan, a 16-year-old student. Focus on identifying main ideas and specific details.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "Main idea",
+        "Specific details",
+        "Daily activities"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "reading",
+      "lessonId": "2",
+      "title": "Travel Experiences",
+      "description": "Read about a family trip to Da Lat.",
+      "content": "Practice with a travel-related passage. Identify destinations, activities, and details about the trip.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "Destination details",
+        "Activities",
+        "Personal experiences"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "reading",
+      "lessonId": "3",
+      "title": "Environment & Climate Change",
+      "description": "Read about climate change and its global impact.",
+      "content": "Practice reading academic passages. Identify causes, effects, and proposed solutions to environmental problems.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "Causes & effects",
+        "Global issues",
+        "Vocabulary in context"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "reading",
+      "lessonId": "Test",
+      "title": "Reading Test - Social Media",
+      "description": "Reading test on the topic of social media.",
+      "content": "Read a longer academic passage about social media and answer 12 comprehension questions.",
+      "order": 4,
+      "imageUrl": "",
+      "examples": [
+        "Long passage",
+        "Inference",
+        "Vocabulary"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "writing",
+      "lessonId": "1",
+      "title": "Basic Writing",
+      "description": "Practice basic paragraph writing.",
+      "content": "Self-introduction, daily routine, and writing about your family. Use Present Simple and basic vocabulary.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "Self introduction",
+        "Daily routine",
+        "My family"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "writing",
+      "lessonId": "2",
+      "title": "Descriptive Writing",
+      "description": "Describe places and memorable events.",
+      "content": "Use adjectives and sensory words to describe your hometown, favorite places, and memorable days.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "My hometown",
+        "Favorite place",
+        "A memorable day"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "writing",
+      "lessonId": "3",
+      "title": "Opinion & Formal Writing",
+      "description": "Express opinions and write formal emails.",
+      "content": "Give clear opinions with reasons. Write formal/informal emails with proper structure.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "Opinion essay",
+        "Email invitation",
+        "Formal structure"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "writing",
+      "lessonId": "Test",
+      "title": "Writing Test",
+      "description": "Writing test covering opinion, descriptive, and email tasks.",
+      "content": "Three writing prompts covering the three styles.",
+      "order": 4,
+      "imageUrl": "",
+      "examples": [
+        "Opinion",
+        "Descriptive",
+        "Email"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "listening",
+      "lessonId": "1",
+      "title": "Phone Message",
+      "description": "Listen to a business phone call.",
+      "content": "A phone call from Marina Silva at Old Time Toys to John about new products and price information.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "Caller's name",
+        "Company",
+        "Email address"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "listening",
+      "lessonId": "2",
+      "title": "Staff Briefing",
+      "description": "Listen to a company announcement.",
+      "content": "A staff briefing about an employee leaving and changes to the car park and canteen payment.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "Employee changes",
+        "Car park",
+        "Cashless canteen"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "listening",
+      "lessonId": "3",
+      "title": "Birthday Party Invitation",
+      "description": "Listen to a phone message about a birthday party.",
+      "content": "A phone message inviting you to a birthday party at the cousin's house in the countryside.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "Party location",
+        "Date",
+        "Directions"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "listening",
+      "lessonId": "Test",
+      "title": "Listening Test - Project Meeting",
+      "description": "Listen to a project meeting discussion.",
+      "content": "A team meeting about a new project: timeline, leadership, and decision making with agile vs. waterfall approaches.",
+      "order": 4,
+      "imageUrl": "",
+      "examples": [
+        "Meeting roles",
+        "Decisions",
+        "Opinions"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "speaking",
+      "lessonId": "1",
+      "title": "Pronunciation Basics",
+      "description": "Speak clearly with correct pronunciation.",
+      "content": "Master vowel sounds, consonants, word stress, and intonation to be easily understood in English.",
+      "order": 1,
+      "imageUrl": "",
+      "examples": [
+        "Long vs short vowels",
+        "Word stress",
+        "Sentence intonation"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "speaking",
+      "lessonId": "2",
+      "title": "Conversation Skills",
+      "description": "Hold natural everyday conversations.",
+      "content": "Learn how to start, maintain, and end conversations with greetings, small talk, and polite endings.",
+      "order": 2,
+      "imageUrl": "",
+      "examples": [
+        "Greetings",
+        "Small talk topics",
+        "Polite goodbyes"
+      ],
+      "hasQuiz": true
+    },
+    {
+      "subjectId": "speaking",
+      "lessonId": "3",
+      "title": "Presentation Skills",
+      "description": "Deliver effective presentations in English.",
+      "content": "Structure your talk, use signposting language, and engage your audience with clear delivery.",
+      "order": 3,
+      "imageUrl": "",
+      "examples": [
+        "Opening hook",
+        "Signposting phrases",
+        "Strong closing"
+      ],
+      "hasQuiz": true
+    }
+  ],
+  "questions": [
+    {
+      "questionId": "GRA001",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "I usually _____ coffee in the morning.",
+      "options": [
+        {
+          "key": "A",
+          "text": "drink"
+        },
+        {
+          "key": "B",
+          "text": "am drinking"
+        },
+        {
+          "key": "C",
+          "text": "drinks"
+        },
+        {
+          "key": "D",
+          "text": "drinking"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Present Simple for habits and routines."
+    },
+    {
+      "questionId": "GRA002",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "Look! The baby _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cries"
+        },
+        {
+          "key": "B",
+          "text": "is crying"
+        },
+        {
+          "key": "C",
+          "text": "cry"
+        },
+        {
+          "key": "D",
+          "text": "crying"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Continuous for actions happening now."
+    },
+    {
+      "questionId": "GRA003",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "She _____ to work every day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "goes"
+        },
+        {
+          "key": "C",
+          "text": "is going"
+        },
+        {
+          "key": "D",
+          "text": "going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Simple + 3rd person singular."
+    },
+    {
+      "questionId": "GRA004",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "They _____ football right now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "play"
+        },
+        {
+          "key": "B",
+          "text": "plays"
+        },
+        {
+          "key": "C",
+          "text": "are playing"
+        },
+        {
+          "key": "D",
+          "text": "playing"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Present Continuous for current action."
+    },
+    {
+      "questionId": "GRA005",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "_____ you like pizza?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do"
+        },
+        {
+          "key": "B",
+          "text": "Does"
+        },
+        {
+          "key": "C",
+          "text": "Are"
+        },
+        {
+          "key": "D",
+          "text": "Is"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Present Simple - Yes/No question."
+    },
+    {
+      "questionId": "GRA006",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "He _____ TV at the moment.",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch"
+        },
+        {
+          "key": "B",
+          "text": "watches"
+        },
+        {
+          "key": "C",
+          "text": "is watching"
+        },
+        {
+          "key": "D",
+          "text": "watching"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Present Continuous + \"at the moment\"."
+    },
+    {
+      "questionId": "GRA007",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "Water _____ at 100 degrees Celsius.",
+      "options": [
+        {
+          "key": "A",
+          "text": "boil"
+        },
+        {
+          "key": "B",
+          "text": "boils"
+        },
+        {
+          "key": "C",
+          "text": "is boiling"
+        },
+        {
+          "key": "D",
+          "text": "boiling"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Simple for facts."
+    },
+    {
+      "questionId": "GRA008",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "1",
+      "topic": "Present Simple & Continuous",
+      "questionType": "multiple_choice",
+      "questionText": "Be quiet! I _____ to the radio.",
+      "options": [
+        {
+          "key": "A",
+          "text": "listen"
+        },
+        {
+          "key": "B",
+          "text": "am listening"
+        },
+        {
+          "key": "C",
+          "text": "listens"
+        },
+        {
+          "key": "D",
+          "text": "listening"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Continuous for temporary action."
+    },
+    {
+      "questionId": "GRA009",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "I _____ to Da Lat last weekend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "went"
+        },
+        {
+          "key": "C",
+          "text": "goes"
+        },
+        {
+          "key": "D",
+          "text": "going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple of \"go\" is \"went\"."
+    },
+    {
+      "questionId": "GRA010",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "She _____ her homework yesterday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "finish"
+        },
+        {
+          "key": "B",
+          "text": "finished"
+        },
+        {
+          "key": "C",
+          "text": "finishes"
+        },
+        {
+          "key": "D",
+          "text": "finishing"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Regular verb + -ed."
+    },
+    {
+      "questionId": "GRA011",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "_____ you watch the movie last night?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did"
+        },
+        {
+          "key": "B",
+          "text": "Do"
+        },
+        {
+          "key": "C",
+          "text": "Does"
+        },
+        {
+          "key": "D",
+          "text": "Are"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Past Simple - Yes/No question."
+    },
+    {
+      "questionId": "GRA012",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "They _____ in Hanoi from 2018 to 2022.",
+      "options": [
+        {
+          "key": "A",
+          "text": "live"
+        },
+        {
+          "key": "B",
+          "text": "lived"
+        },
+        {
+          "key": "C",
+          "text": "lives"
+        },
+        {
+          "key": "D",
+          "text": "living"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple for completed actions in the past."
+    },
+    {
+      "questionId": "GRA013",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "He _____ breakfast this morning.",
+      "options": [
+        {
+          "key": "A",
+          "text": "not eat"
+        },
+        {
+          "key": "B",
+          "text": "didn't eat"
+        },
+        {
+          "key": "C",
+          "text": "doesn't eat"
+        },
+        {
+          "key": "D",
+          "text": "isn't eating"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Negative form of Past Simple."
+    },
+    {
+      "questionId": "GRA014",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "What _____ you do last summer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "did"
+        },
+        {
+          "key": "C",
+          "text": "does"
+        },
+        {
+          "key": "D",
+          "text": "doing"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple - Wh question."
+    },
+    {
+      "questionId": "GRA015",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "My phone _____ yesterday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "break"
+        },
+        {
+          "key": "B",
+          "text": "broke"
+        },
+        {
+          "key": "C",
+          "text": "broken"
+        },
+        {
+          "key": "D",
+          "text": "breaking"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Irregular verb \"break - broke\"."
+    },
+    {
+      "questionId": "GRA016",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "2",
+      "topic": "Past Simple",
+      "questionType": "multiple_choice",
+      "questionText": "We _____ to the beach two days ago.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "went"
+        },
+        {
+          "key": "C",
+          "text": "goes"
+        },
+        {
+          "key": "D",
+          "text": "going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple."
+    },
+    {
+      "questionId": "GRA017",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "It _____ rain tomorrow.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will"
+        },
+        {
+          "key": "B",
+          "text": "is going to"
+        },
+        {
+          "key": "C",
+          "text": "rains"
+        },
+        {
+          "key": "D",
+          "text": "raining"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Prediction - use \"will\"."
+    },
+    {
+      "questionId": "GRA018",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "I _____ visit my grandparents next weekend.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will"
+        },
+        {
+          "key": "B",
+          "text": "am going to"
+        },
+        {
+          "key": "C",
+          "text": "go"
+        },
+        {
+          "key": "D",
+          "text": "going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Plan / intention - use \"be going to\"."
+    },
+    {
+      "questionId": "GRA019",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "_____ you help me with my homework?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Will"
+        },
+        {
+          "key": "B",
+          "text": "Are"
+        },
+        {
+          "key": "C",
+          "text": "Do"
+        },
+        {
+          "key": "D",
+          "text": "Shall"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Offer / request - use \"Will you...?\""
+    },
+    {
+      "questionId": "GRA020",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "Look at the clouds! It _____ rain.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will"
+        },
+        {
+          "key": "B",
+          "text": "is going to"
+        },
+        {
+          "key": "C",
+          "text": "rains"
+        },
+        {
+          "key": "D",
+          "text": "rained"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Evidence-based prediction - \"be going to\"."
+    },
+    {
+      "questionId": "GRA021",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "We _____ a party next Saturday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "are going to have"
+        },
+        {
+          "key": "C",
+          "text": "will have"
+        },
+        {
+          "key": "D",
+          "text": "having"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Plan - \"be going to\"."
+    },
+    {
+      "questionId": "GRA022",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "She _____ probably pass the exam.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is going to"
+        },
+        {
+          "key": "B",
+          "text": "will"
+        },
+        {
+          "key": "C",
+          "text": "goes"
+        },
+        {
+          "key": "D",
+          "text": "going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Opinion / prediction - \"will\"."
+    },
+    {
+      "questionId": "GRA023",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "What _____ you do tonight?",
+      "options": [
+        {
+          "key": "A",
+          "text": "will"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "do"
+        },
+        {
+          "key": "D",
+          "text": "going to"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Future question with \"will\"."
+    },
+    {
+      "questionId": "GRA024",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "3",
+      "topic": "Future Forms",
+      "questionType": "multiple_choice",
+      "questionText": "I promise I _____ be late.",
+      "options": [
+        {
+          "key": "A",
+          "text": "am not"
+        },
+        {
+          "key": "B",
+          "text": "won't"
+        },
+        {
+          "key": "C",
+          "text": "don't"
+        },
+        {
+          "key": "D",
+          "text": "am not going to"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Promise - use \"will / won't\"."
+    },
+    {
+      "questionId": "GRAT001",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "I usually _____ breakfast at 7 AM.",
+      "options": [
+        {
+          "key": "A",
+          "text": "eat"
+        },
+        {
+          "key": "B",
+          "text": "eats"
+        },
+        {
+          "key": "C",
+          "text": "am eating"
+        },
+        {
+          "key": "D",
+          "text": "eating"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Present Simple for habits."
+    },
+    {
+      "questionId": "GRAT002",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "Listen! Someone _____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "knocks"
+        },
+        {
+          "key": "B",
+          "text": "is knocking"
+        },
+        {
+          "key": "C",
+          "text": "knock"
+        },
+        {
+          "key": "D",
+          "text": "knocked"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Continuous."
+    },
+    {
+      "questionId": "GRAT003",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "She _____ to Ho Chi Minh City last month.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "went"
+        },
+        {
+          "key": "C",
+          "text": "goes"
+        },
+        {
+          "key": "D",
+          "text": "is going"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple."
+    },
+    {
+      "questionId": "GRAT004",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "_____ you go out yesterday?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do"
+        },
+        {
+          "key": "B",
+          "text": "Did"
+        },
+        {
+          "key": "C",
+          "text": "Are"
+        },
+        {
+          "key": "D",
+          "text": "Will"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple question."
+    },
+    {
+      "questionId": "GRAT005",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "We _____ a new house next year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "buy"
+        },
+        {
+          "key": "B",
+          "text": "are going to buy"
+        },
+        {
+          "key": "C",
+          "text": "will buy"
+        },
+        {
+          "key": "D",
+          "text": "bought"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Future plan."
+    },
+    {
+      "questionId": "GRAT006",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "It _____ tomorrow.",
+      "options": [
+        {
+          "key": "A",
+          "text": "will rain"
+        },
+        {
+          "key": "B",
+          "text": "is raining"
+        },
+        {
+          "key": "C",
+          "text": "rains"
+        },
+        {
+          "key": "D",
+          "text": "rained"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Prediction."
+    },
+    {
+      "questionId": "GRAT007",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "He _____ his homework every evening.",
+      "options": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "does"
+        },
+        {
+          "key": "C",
+          "text": "is doing"
+        },
+        {
+          "key": "D",
+          "text": "did"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Present Simple."
+    },
+    {
+      "questionId": "GRAT008",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "Look at the sky! It _____ .",
+      "options": [
+        {
+          "key": "A",
+          "text": "will rain"
+        },
+        {
+          "key": "B",
+          "text": "is going to rain"
+        },
+        {
+          "key": "C",
+          "text": "rained"
+        },
+        {
+          "key": "D",
+          "text": "rains"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Evidence-based future."
+    },
+    {
+      "questionId": "GRAT009",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "They _____ in Hanoi when they were young.",
+      "options": [
+        {
+          "key": "A",
+          "text": "live"
+        },
+        {
+          "key": "B",
+          "text": "lived"
+        },
+        {
+          "key": "C",
+          "text": "lives"
+        },
+        {
+          "key": "D",
+          "text": "are living"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple."
+    },
+    {
+      "questionId": "GRAT010",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "I promise I _____ forget your birthday.",
+      "options": [
+        {
+          "key": "A",
+          "text": "won't"
+        },
+        {
+          "key": "B",
+          "text": "am not"
+        },
+        {
+          "key": "C",
+          "text": "don't"
+        },
+        {
+          "key": "D",
+          "text": "am not going to"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Promise with \"will\"."
+    },
+    {
+      "questionId": "GRAT011",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "Water _____ at 0°C.",
+      "options": [
+        {
+          "key": "A",
+          "text": "freeze"
+        },
+        {
+          "key": "B",
+          "text": "freezes"
+        },
+        {
+          "key": "C",
+          "text": "is freezing"
+        },
+        {
+          "key": "D",
+          "text": "froze"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fact - Present Simple."
+    },
+    {
+      "questionId": "GRAT012",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "What _____ you do last weekend?",
+      "options": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "did"
+        },
+        {
+          "key": "C",
+          "text": "are"
+        },
+        {
+          "key": "D",
+          "text": "will"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple."
+    },
+    {
+      "questionId": "GRAT013",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "She _____ TV now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch"
+        },
+        {
+          "key": "B",
+          "text": "watches"
+        },
+        {
+          "key": "C",
+          "text": "is watching"
+        },
+        {
+          "key": "D",
+          "text": "watched"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Present Continuous."
+    },
+    {
+      "questionId": "GRAT014",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "We _____ to the cinema tomorrow evening.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "are going"
+        },
+        {
+          "key": "C",
+          "text": "will go"
+        },
+        {
+          "key": "D",
+          "text": "went"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Plan."
+    },
+    {
+      "questionId": "GRAT015",
+      "skill": "grammar",
+      "unitId": "GRA",
+      "lessonId": "Test",
+      "topic": "Mixed Grammar",
+      "questionType": "multiple_choice",
+      "questionText": "He _____ his leg last year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "break"
+        },
+        {
+          "key": "B",
+          "text": "broke"
+        },
+        {
+          "key": "C",
+          "text": "breaks"
+        },
+        {
+          "key": "D",
+          "text": "is breaking"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Past Simple (irregular)."
+    },
+    {
+      "questionId": "VOC001",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"delicious\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "very tasty"
+        },
+        {
+          "key": "B",
+          "text": "very bitter"
+        },
+        {
+          "key": "C",
+          "text": "very sour"
+        },
+        {
+          "key": "D",
+          "text": "very salty"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "\"Delicious\" means very tasty."
+    },
+    {
+      "questionId": "VOC002",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "I'm thirsty. I need something to ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "eat"
+        },
+        {
+          "key": "B",
+          "text": "drink"
+        },
+        {
+          "key": "C",
+          "text": "cook"
+        },
+        {
+          "key": "D",
+          "text": "sleep"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "\"Thirsty\" means you want to drink something."
+    },
+    {
+      "questionId": "VOC003",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "Which word means \"cay\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sweet"
+        },
+        {
+          "key": "B",
+          "text": "spicy"
+        },
+        {
+          "key": "C",
+          "text": "sour"
+        },
+        {
+          "key": "D",
+          "text": "bitter"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "\"Spicy\" is used for hot and peppery food."
+    },
+    {
+      "questionId": "VOC004",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "What do we call the sweet food eaten after the main meal?",
+      "options": [
+        {
+          "key": "A",
+          "text": "starter"
+        },
+        {
+          "key": "B",
+          "text": "dessert"
+        },
+        {
+          "key": "C",
+          "text": "appetizer"
+        },
+        {
+          "key": "D",
+          "text": "main course"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dessert is the sweet course at the end of a meal."
+    },
+    {
+      "questionId": "VOC005",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "\"Fresh\" vegetables are ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "old"
+        },
+        {
+          "key": "B",
+          "text": "recently picked"
+        },
+        {
+          "key": "C",
+          "text": "frozen"
+        },
+        {
+          "key": "D",
+          "text": "canned"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fresh = newly harvested or produced."
+    },
+    {
+      "questionId": "VOC006",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "A person who doesn’t eat meat is called a ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "carnivore"
+        },
+        {
+          "key": "B",
+          "text": "vegetarian"
+        },
+        {
+          "key": "C",
+          "text": "chef"
+        },
+        {
+          "key": "D",
+          "text": "baker"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Vegetarian = a person who doesn’t eat meat."
+    },
+    {
+      "questionId": "VOC007",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"bitter\" taste like?",
+      "options": [
+        {
+          "key": "A",
+          "text": "like sugar"
+        },
+        {
+          "key": "B",
+          "text": "like black coffee"
+        },
+        {
+          "key": "C",
+          "text": "like honey"
+        },
+        {
+          "key": "D",
+          "text": "like salt"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bitter is a sharp, unpleasant taste."
+    },
+    {
+      "questionId": "VOC008",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "1",
+      "topic": "Food & Drink",
+      "questionType": "multiple_choice",
+      "questionText": "A \"recipe\" is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a resta"
+        },
+        {
+          "key": "B",
+          "text": "cooking instructions"
+        },
+        {
+          "key": "C",
+          "text": "a menu"
+        },
+        {
+          "key": "D",
+          "text": "a kitchen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Recipe = instructions for cooking a dish."
+    },
+    {
+      "questionId": "VOC009",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "What is another word for \"journey\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "trip"
+        },
+        {
+          "key": "B",
+          "text": "ticket"
+        },
+        {
+          "key": "C",
+          "text": "suitcase"
+        },
+        {
+          "key": "D",
+          "text": "passport"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Journey = trip."
+    },
+    {
+      "questionId": "VOC010",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "When you leave the airport, you go through ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "security"
+        },
+        {
+          "key": "B",
+          "text": "customs"
+        },
+        {
+          "key": "C",
+          "text": "boarding"
+        },
+        {
+          "key": "D",
+          "text": "check-in"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Customs is where they check your passport and bags."
+    },
+    {
+      "questionId": "VOC011",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "A \"direct flight\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "you change planes"
+        },
+        {
+          "key": "B",
+          "text": "no stop"
+        },
+        {
+          "key": "C",
+          "text": "very cheap"
+        },
+        {
+          "key": "D",
+          "text": "very long"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Direct flight = no stops."
+    },
+    {
+      "questionId": "VOC012",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "The person who drives a taxi is called a ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "pilot"
+        },
+        {
+          "key": "B",
+          "text": "driver"
+        },
+        {
+          "key": "C",
+          "text": "conductor"
+        },
+        {
+          "key": "D",
+          "text": "flight attendant"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Taxi driver."
+    },
+    {
+      "questionId": "VOC013",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "\"Luggage\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tickets"
+        },
+        {
+          "key": "B",
+          "text": "bags and suitcases"
+        },
+        {
+          "key": "C",
+          "text": "money"
+        },
+        {
+          "key": "D",
+          "text": "map"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Luggage = hành lý."
+    },
+    {
+      "questionId": "VOC014",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "To \"board\" a plane means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "get off the plane"
+        },
+        {
+          "key": "B",
+          "text": "get on the plane"
+        },
+        {
+          "key": "C",
+          "text": "check the ticket"
+        },
+        {
+          "key": "D",
+          "text": "buy a ticket"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Board = get on a plane/train."
+    },
+    {
+      "questionId": "VOC015",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "A \"round-trip ticket\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "one way only"
+        },
+        {
+          "key": "B",
+          "text": "go and come back"
+        },
+        {
+          "key": "C",
+          "text": "first class"
+        },
+        {
+          "key": "D",
+          "text": "business class"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Round-trip = khứ hồi."
+    },
+    {
+      "questionId": "VOC016",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "2",
+      "topic": "Travel & Transportation",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"delay\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "the flight is early"
+        },
+        {
+          "key": "B",
+          "text": "the flight is late"
+        },
+        {
+          "key": "C",
+          "text": "the flight is cheap"
+        },
+        {
+          "key": "D",
+          "text": "the flight is full"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Delay = hoãn chuyến."
+    },
+    {
+      "questionId": "VOC017",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"overtime\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "work less hours"
+        },
+        {
+          "key": "B",
+          "text": "work extra hours"
+        },
+        {
+          "key": "C",
+          "text": "work from home"
+        },
+        {
+          "key": "D",
+          "text": "take a day off"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Overtime = làm thêm giờ."
+    },
+    {
+      "questionId": "VOC018",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "A \"meeting\" is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a place to eat"
+        },
+        {
+          "key": "B",
+          "text": "a discussion at work"
+        },
+        {
+          "key": "C",
+          "text": "a type of job"
+        },
+        {
+          "key": "D",
+          "text": "a holiday"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Meeting = cuộc họp."
+    },
+    {
+      "questionId": "VOC019",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "If you \"quit\" your job, you ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "start a new job"
+        },
+        {
+          "key": "B",
+          "text": "stop working there"
+        },
+        {
+          "key": "C",
+          "text": "get promoted"
+        },
+        {
+          "key": "D",
+          "text": "get a raise"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Quit = nghỉ việc."
+    },
+    {
+      "questionId": "VOC020",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "\"Deadline\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the start of a project"
+        },
+        {
+          "key": "B",
+          "text": "the final date"
+        },
+        {
+          "key": "C",
+          "text": "a type of meeting"
+        },
+        {
+          "key": "D",
+          "text": "salary"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Deadline = hạn chót."
+    },
+    {
+      "questionId": "VOC021",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "What is a \"commute\"?",
+      "options": [
+        {
+          "key": "A",
+          "text": "time to sleep"
+        },
+        {
+          "key": "B",
+          "text": "travel to work"
+        },
+        {
+          "key": "C",
+          "text": "lunch break"
+        },
+        {
+          "key": "D",
+          "text": "vacation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Commute = di chuyển đi làm."
+    },
+    {
+      "questionId": "VOC022",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "To \"promote\" someone means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "fire them"
+        },
+        {
+          "key": "B",
+          "text": "give them a better job"
+        },
+        {
+          "key": "C",
+          "text": "reduce their salary"
+        },
+        {
+          "key": "D",
+          "text": "give them more work"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Promote = thăng chức."
+    },
+    {
+      "questionId": "VOC023",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "\"Exhausted\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "very happy"
+        },
+        {
+          "key": "B",
+          "text": "very tired"
+        },
+        {
+          "key": "C",
+          "text": "very excited"
+        },
+        {
+          "key": "D",
+          "text": "very bored"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Exhausted = kiệt sức."
+    },
+    {
+      "questionId": "VOC024",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "3",
+      "topic": "Work & Daily Routine",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"colleague\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "boss"
+        },
+        {
+          "key": "B",
+          "text": "coworker"
+        },
+        {
+          "key": "C",
+          "text": "customer"
+        },
+        {
+          "key": "D",
+          "text": "client"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Colleague = đồng nghiệp."
+    },
+    {
+      "questionId": "VOCT001",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"delicious\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "very tasty"
+        },
+        {
+          "key": "B",
+          "text": "very spicy"
+        },
+        {
+          "key": "C",
+          "text": "very sour"
+        },
+        {
+          "key": "D",
+          "text": "very bitter"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Delicious = very tasty."
+    },
+    {
+      "questionId": "VOCT002",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "A \"vegetarian\" is a person who ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "eats only meat"
+        },
+        {
+          "key": "B",
+          "text": "doesn’t eat meat"
+        },
+        {
+          "key": "C",
+          "text": "eats only vegetables"
+        },
+        {
+          "key": "D",
+          "text": "loves cooking"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Vegetarian doesn’t eat meat."
+    },
+    {
+      "questionId": "VOCT003",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "A \"round-trip ticket\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "one way"
+        },
+        {
+          "key": "B",
+          "text": "go and return"
+        },
+        {
+          "key": "C",
+          "text": "first class"
+        },
+        {
+          "key": "D",
+          "text": "business class"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Round-trip = khứ hồi."
+    },
+    {
+      "questionId": "VOCT004",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "If your flight is \"delayed\", it is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "early"
+        },
+        {
+          "key": "B",
+          "text": "late"
+        },
+        {
+          "key": "C",
+          "text": "cancelled"
+        },
+        {
+          "key": "D",
+          "text": "cheap"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Delayed = hoãn chuyến."
+    },
+    {
+      "questionId": "VOCT005",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "\"Overtime\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "normal working hours"
+        },
+        {
+          "key": "B",
+          "text": "extra working hours"
+        },
+        {
+          "key": "C",
+          "text": "holiday"
+        },
+        {
+          "key": "D",
+          "text": "break time"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Overtime = làm thêm giờ."
+    },
+    {
+      "questionId": "VOCT006",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "\"Luggage\" refers to ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tickets"
+        },
+        {
+          "key": "B",
+          "text": "bags and suitcases"
+        },
+        {
+          "key": "C",
+          "text": "money"
+        },
+        {
+          "key": "D",
+          "text": "food"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Luggage = hành lý."
+    },
+    {
+      "questionId": "VOCT007",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "A \"deadline\" is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the beginning"
+        },
+        {
+          "key": "B",
+          "text": "the final date"
+        },
+        {
+          "key": "C",
+          "text": "a meeting"
+        },
+        {
+          "key": "D",
+          "text": "a promotion"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Deadline = hạn chót."
+    },
+    {
+      "questionId": "VOCT008",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "\"Exhausted\" means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "very happy"
+        },
+        {
+          "key": "B",
+          "text": "very tired"
+        },
+        {
+          "key": "C",
+          "text": "very bored"
+        },
+        {
+          "key": "D",
+          "text": "very angry"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Exhausted = extremely tired."
+    },
+    {
+      "questionId": "VOCT009",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"colleague\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "boss"
+        },
+        {
+          "key": "B",
+          "text": "coworker"
+        },
+        {
+          "key": "C",
+          "text": "customer"
+        },
+        {
+          "key": "D",
+          "text": "stranger"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Colleague = đồng nghiệp."
+    },
+    {
+      "questionId": "VOCT010",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "A \"recipe\" is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a restaurant"
+        },
+        {
+          "key": "B",
+          "text": "cooking instructions"
+        },
+        {
+          "key": "C",
+          "text": "a menu"
+        },
+        {
+          "key": "D",
+          "text": "a kitchen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Recipe = công thức nấu ăn."
+    },
+    {
+      "questionId": "VOCT011",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "\"Spicy\" food is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sweet"
+        },
+        {
+          "key": "B",
+          "text": "hot and peppery"
+        },
+        {
+          "key": "C",
+          "text": "sour"
+        },
+        {
+          "key": "D",
+          "text": "bitter"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Spicy = cay."
+    },
+    {
+      "questionId": "VOCT012",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "To \"quit\" a job means ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "start working"
+        },
+        {
+          "key": "B",
+          "text": "stop working"
+        },
+        {
+          "key": "C",
+          "text": "get promoted"
+        },
+        {
+          "key": "D",
+          "text": "get more salary"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Quit = nghỉ việc."
+    },
+    {
+      "questionId": "VOCT013",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "\"Fresh\" food is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "old"
+        },
+        {
+          "key": "B",
+          "text": "recently produced"
+        },
+        {
+          "key": "C",
+          "text": "frozen"
+        },
+        {
+          "key": "D",
+          "text": "canned"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fresh = tươi mới."
+    },
+    {
+      "questionId": "VOCT014",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "A \"commute\" is the ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "time you sleep"
+        },
+        {
+          "key": "B",
+          "text": "travel to work"
+        },
+        {
+          "key": "C",
+          "text": "time for lunch"
+        },
+        {
+          "key": "D",
+          "text": "time for vacation"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Commute = di chuyển đi làm."
+    },
+    {
+      "questionId": "VOCT015",
+      "skill": "vocabulary",
+      "unitId": "VOC",
+      "lessonId": "Test",
+      "topic": "Mixed Topics",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"bitter\" mean?",
+      "options": [
+        {
+          "key": "A",
+          "text": "sweet"
+        },
+        {
+          "key": "B",
+          "text": "sharp and unpleasant"
+        },
+        {
+          "key": "C",
+          "text": "salty"
+        },
+        {
+          "key": "D",
+          "text": "spicy"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Bitter = đắng."
+    },
+    {
+      "questionId": "REA001",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "What is the main idea of the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lan's school"
+        },
+        {
+          "key": "B",
+          "text": "Lan's daily routine"
+        },
+        {
+          "key": "C",
+          "text": "Lan's favorite food"
+        },
+        {
+          "key": "D",
+          "text": "Lan's friends"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The passage is about her daily activities."
+    },
+    {
+      "questionId": "REA002",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "What time does Lan get up?",
+      "options": [
+        {
+          "key": "A",
+          "text": "05:00"
+        },
+        {
+          "key": "B",
+          "text": "06:00"
+        },
+        {
+          "key": "C",
+          "text": "07:00"
+        },
+        {
+          "key": "D",
+          "text": "06:30"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "She gets up at 6 o'clock."
+    },
+    {
+      "questionId": "REA003",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "How does Lan go to school?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By bus"
+        },
+        {
+          "key": "B",
+          "text": "By motorbike"
+        },
+        {
+          "key": "C",
+          "text": "By bike"
+        },
+        {
+          "key": "D",
+          "text": "On foot"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "She rides her bike."
+    },
+    {
+      "questionId": "REA004",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "Which subjects does she like?",
+      "options": [
+        {
+          "key": "A",
+          "text": "History and Chemistry"
+        },
+        {
+          "key": "B",
+          "text": "English and Math"
+        },
+        {
+          "key": "C",
+          "text": "Physics and Biology"
+        },
+        {
+          "key": "D",
+          "text": "Art and Music"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "English and Mathematics."
+    },
+    {
+      "questionId": "REA005",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "What does she do in the evening?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Watch TV"
+        },
+        {
+          "key": "B",
+          "text": "Play sports"
+        },
+        {
+          "key": "C",
+          "text": "Do homework"
+        },
+        {
+          "key": "D",
+          "text": "Play games"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "She does her homework."
+    },
+    {
+      "questionId": "REA006",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "1",
+      "topic": "Daily Life",
+      "passageId": "P001",
+      "passageText": "My name is Lan. I am a 16-year-old student. Every morning, I get up at 6 o'clock. I have breakfast with my family and then ride my bike to school. My favorite subjects are English and Mathematics. After school, I often play badminton with my friends. In the evening, I do my homework and help my mother with housework.",
+      "questionType": "multiple_choice",
+      "questionText": "How old is Lan?",
+      "options": [
+        {
+          "key": "A",
+          "text": "14"
+        },
+        {
+          "key": "B",
+          "text": "15"
+        },
+        {
+          "key": "C",
+          "text": "16"
+        },
+        {
+          "key": "D",
+          "text": "17"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "She is 16 years old."
+    },
+    {
+      "questionId": "REA007",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "2",
+      "topic": "Travel Experiences",
+      "passageId": "P002",
+      "passageText": "Last summer, my family and I visited Da Lat for 5 days. The weather was very cool and fresh. We stayed at a small hotel near Xuan Huong Lake. During the trip, we went to Datanla Waterfall, visited the Crazy House, and tried many delicious local foods such as avocado ice cream and grilled corn. It was a wonderful trip.",
+      "questionType": "multiple_choice",
+      "questionText": "Where did the writer go last summer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hanoi"
+        },
+        {
+          "key": "B",
+          "text": "Da Lat"
+        },
+        {
+          "key": "C",
+          "text": "Hoi An"
+        },
+        {
+          "key": "D",
+          "text": "Nha Trang"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The writer went to Da Lat."
+    },
+    {
+      "questionId": "REA008",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "2",
+      "topic": "Travel Experiences",
+      "passageId": "P002",
+      "passageText": "Last summer, my family and I visited Da Lat for 5 days. The weather was very cool and fresh. We stayed at a small hotel near Xuan Huong Lake. During the trip, we went to Datanla Waterfall, visited the Crazy House, and tried many delicious local foods such as avocado ice cream and grilled corn. It was a wonderful trip.",
+      "questionType": "multiple_choice",
+      "questionText": "How long did they stay there?",
+      "options": [
+        {
+          "key": "A",
+          "text": "3 days"
+        },
+        {
+          "key": "B",
+          "text": "5 days"
+        },
+        {
+          "key": "C",
+          "text": "7 days"
+        },
+        {
+          "key": "D",
+          "text": "10 days"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They stayed for 5 days."
+    },
+    {
+      "questionId": "REA009",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "2",
+      "topic": "Travel Experiences",
+      "passageId": "P002",
+      "passageText": "Last summer, my family and I visited Da Lat for 5 days. The weather was very cool and fresh. We stayed at a small hotel near Xuan Huong Lake. During the trip, we went to Datanla Waterfall, visited the Crazy House, and tried many delicious local foods such as avocado ice cream and grilled corn. It was a wonderful trip.",
+      "questionType": "multiple_choice",
+      "questionText": "What was the weather like in Da Lat?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hot and humid"
+        },
+        {
+          "key": "B",
+          "text": "Cool and fresh"
+        },
+        {
+          "key": "C",
+          "text": "Rainy"
+        },
+        {
+          "key": "D",
+          "text": "Windy"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "It was cool and fresh."
+    },
+    {
+      "questionId": "REA010",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "2",
+      "topic": "Travel Experiences",
+      "passageId": "P002",
+      "passageText": "Last summer, my family and I visited Da Lat for 5 days. The weather was very cool and fresh. We stayed at a small hotel near Xuan Huong Lake. During the trip, we went to Datanla Waterfall, visited the Crazy House, and tried many delicious local foods such as avocado ice cream and grilled corn. It was a wonderful trip.",
+      "questionType": "multiple_choice",
+      "questionText": "Where did they stay?",
+      "options": [
+        {
+          "key": "A",
+          "text": "At a friend's house"
+        },
+        {
+          "key": "B",
+          "text": "At a small hotel"
+        },
+        {
+          "key": "C",
+          "text": "At a resort"
+        },
+        {
+          "key": "D",
+          "text": "At a homestay"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They stayed at a small hotel."
+    },
+    {
+      "questionId": "REA011",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "2",
+      "topic": "Travel Experiences",
+      "passageId": "P002",
+      "passageText": "Last summer, my family and I visited Da Lat for 5 days. The weather was very cool and fresh. We stayed at a small hotel near Xuan Huong Lake. During the trip, we went to Datanla Waterfall, visited the Crazy House, and tried many delicious local foods such as avocado ice cream and grilled corn. It was a wonderful trip.",
+      "questionType": "multiple_choice",
+      "questionText": "Which food did they try?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Pho and bun cha"
+        },
+        {
+          "key": "B",
+          "text": "Avocado ice cream"
+        },
+        {
+          "key": "C",
+          "text": "Sushi"
+        },
+        {
+          "key": "D",
+          "text": "Pizza"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They tried avocado ice cream."
+    },
+    {
+      "questionId": "REA012",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What is the main topic of the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The advantages of modern technology"
+        },
+        {
+          "key": "B",
+          "text": "The causes and effects of climate change"
+        },
+        {
+          "key": "C",
+          "text": "How to build more factories"
+        },
+        {
+          "key": "D",
+          "text": "Why animals are happy"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The passage discusses climate change and its impacts."
+    },
+    {
+      "questionId": "REA013",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What are the main human activities mentioned?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Using renewable energy"
+        },
+        {
+          "key": "B",
+          "text": "Burning fossil fuels and deforestation"
+        },
+        {
+          "key": "C",
+          "text": "Recycling waste"
+        },
+        {
+          "key": "D",
+          "text": "Planting more trees"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Burning fossil fuels and cutting down forests."
+    },
+    {
+      "questionId": "REA014",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What is the result of rising global temperatures?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lower sea levels"
+        },
+        {
+          "key": "B",
+          "text": "Melting ice caps and rising sea levels"
+        },
+        {
+          "key": "C",
+          "text": "Fewer natural disasters"
+        },
+        {
+          "key": "D",
+          "text": "More forests"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Melting ice caps and rising sea levels."
+    },
+    {
+      "questionId": "REA015",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "Why are some animals in danger?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Because they have no food"
+        },
+        {
+          "key": "B",
+          "text": "They are losing their habitats"
+        },
+        {
+          "key": "C",
+          "text": "They are moving to cities"
+        },
+        {
+          "key": "D",
+          "text": "They like warm weather"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They are losing their habitats."
+    },
+    {
+      "questionId": "REA016",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What should we do to solve the problem?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Increase carbon emissions"
+        },
+        {
+          "key": "B",
+          "text": "Reduce carbon emissions"
+        },
+        {
+          "key": "C",
+          "text": "Cut down more trees"
+        },
+        {
+          "key": "D",
+          "text": "Use more plastic"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Reduce carbon emissions."
+    },
+    {
+      "questionId": "REA017",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What does “extinction” mean in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Animals become stronger"
+        },
+        {
+          "key": "B",
+          "text": "Animals disappear forever"
+        },
+        {
+          "key": "C",
+          "text": "Animals move to new places"
+        },
+        {
+          "key": "D",
+          "text": "Animals become bigger"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Extinction = disappear forever."
+    },
+    {
+      "questionId": "REA018",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "What kind of weather events are increasing?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sunny days"
+        },
+        {
+          "key": "B",
+          "text": "Extreme weather (floods & droughts)"
+        },
+        {
+          "key": "C",
+          "text": "Cold winters"
+        },
+        {
+          "key": "D",
+          "text": "Light rain"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Extreme weather like floods and droughts."
+    },
+    {
+      "questionId": "REA019",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "3",
+      "topic": "Environment",
+      "passageId": "P003",
+      "passageText": "Climate change is one of the biggest problems facing the world today. Due to human activities such as burning fossil fuels and cutting down forests, global temperatures are rising. This causes melting ice caps, rising sea levels, and more extreme weather like floods and droughts. Many animals are losing their habitats and some species are in danger of extinction. Governments and individuals need to take action to reduce carbon emissions and protect the environment.",
+      "questionType": "multiple_choice",
+      "questionText": "Who should take action according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only governments"
+        },
+        {
+          "key": "B",
+          "text": "Only scientists"
+        },
+        {
+          "key": "C",
+          "text": "Governments and individuals"
+        },
+        {
+          "key": "D",
+          "text": "Only companies"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Both governments and individuals."
+    },
+    {
+      "questionId": "REAT001",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What is the main idea of the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Social media is only harmful"
+        },
+        {
+          "key": "B",
+          "text": "The advantages and disadvantages of social media"
+        },
+        {
+          "key": "C",
+          "text": "How to use TikTok effectively"
+        },
+        {
+          "key": "D",
+          "text": "Why young people love Instagram"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The passage discusses both benefits and challenges."
+    },
+    {
+      "questionId": "REAT002",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "According to the passage, what is one benefit of social media?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It makes people more productive"
+        },
+        {
+          "key": "B",
+          "text": "It allows instant communication"
+        },
+        {
+          "key": "C",
+          "text": "It reduces mental health problems"
+        },
+        {
+          "key": "D",
+          "text": "It prevents fake news"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Instant communication is mentioned as a benefit."
+    },
+    {
+      "questionId": "REAT003",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What problem can happen if users spend too much time on social media?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Better sleep"
+        },
+        {
+          "key": "B",
+          "text": "Addiction and lower productivity"
+        },
+        {
+          "key": "C",
+          "text": "More face-to-face communication"
+        },
+        {
+          "key": "D",
+          "text": "Higher income"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Addiction and reduced productivity."
+    },
+    {
+      "questionId": "REAT004",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "Which mental health issues are mentioned?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only happiness"
+        },
+        {
+          "key": "B",
+          "text": "Anxiety and depression"
+        },
+        {
+          "key": "C",
+          "text": "Extreme confidence"
+        },
+        {
+          "key": "D",
+          "text": "Perfect memory"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Anxiety and depression."
+    },
+    {
+      "questionId": "REAT005",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What has made governments want to control social media?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Too many users"
+        },
+        {
+          "key": "B",
+          "text": "Spread of fake news and privacy concerns"
+        },
+        {
+          "key": "C",
+          "text": "Too much entertainment"
+        },
+        {
+          "key": "D",
+          "text": "Low quality videos"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Fake news and privacy issues."
+    },
+    {
+      "questionId": "REAT006",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What does the writer think about social media overall?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It should be banned completely"
+        },
+        {
+          "key": "B",
+          "text": "It is a powerful tool if used responsibly"
+        },
+        {
+          "key": "C",
+          "text": "It has no real benefits"
+        },
+        {
+          "key": "D",
+          "text": "It is only for young people"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Powerful tool when used responsibly."
+    },
+    {
+      "questionId": "REAT007",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What does the word “drawbacks” mean in the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Advantages"
+        },
+        {
+          "key": "B",
+          "text": "Disadvantages"
+        },
+        {
+          "key": "C",
+          "text": "Popular features"
+        },
+        {
+          "key": "D",
+          "text": "New applications"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Drawbacks = disadvantages."
+    },
+    {
+      "questionId": "REAT008",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "Which platforms are mentioned as examples?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only Facebook"
+        },
+        {
+          "key": "B",
+          "text": "Facebook, Instagram, and TikTok"
+        },
+        {
+          "key": "C",
+          "text": "Twitter and LinkedIn"
+        },
+        {
+          "key": "D",
+          "text": "YouTube only"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Facebook, Instagram, and TikTok."
+    },
+    {
+      "questionId": "REAT009",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "Who is most affected by social media addiction?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only old people"
+        },
+        {
+          "key": "B",
+          "text": "Millions of people worldwide"
+        },
+        {
+          "key": "C",
+          "text": "Only children under 10"
+        },
+        {
+          "key": "D",
+          "text": "Only business people"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Millions of people."
+    },
+    {
+      "questionId": "REAT010",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What solution does the passage suggest?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ban all social media"
+        },
+        {
+          "key": "B",
+          "text": "Use social media responsibly"
+        },
+        {
+          "key": "C",
+          "text": "Delete all accounts"
+        },
+        {
+          "key": "D",
+          "text": "Use only one platform"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Use responsibly."
+    },
+    {
+      "questionId": "REAT011",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "What is one negative effect on productivity?",
+      "options": [
+        {
+          "key": "A",
+          "text": "People work harder"
+        },
+        {
+          "key": "B",
+          "text": "Reduced productivity"
+        },
+        {
+          "key": "C",
+          "text": "People earn more money"
+        },
+        {
+          "key": "D",
+          "text": "Students get better grades"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Reduced productivity."
+    },
+    {
+      "questionId": "REAT012",
+      "skill": "reading",
+      "unitId": "REA",
+      "lessonId": "Test",
+      "topic": "Social Media",
+      "passageId": "P006",
+      "passageText": "In recent years, social media has become an essential part of daily life for millions of people around the world. While it offers many benefits such as instant communication, sharing information, and building communities, it also brings serious challenges. Many users spend too much time on platforms like Facebook, Instagram, and TikTok, which can lead to addiction, reduced productivity, and mental health issues such as anxiety and depression. Moreover, the spread of fake news and privacy concerns have made governments and experts call for stricter regulations. Despite these drawbacks, social media remains a powerful tool when used responsibly.",
+      "questionType": "multiple_choice",
+      "questionText": "The passage suggests that social media is ______.",
+      "options": [
+        {
+          "key": "A",
+          "text": "completely useless"
+        },
+        {
+          "key": "B",
+          "text": "both useful and harmful"
+        },
+        {
+          "key": "C",
+          "text": "only harmful to teenagers"
+        },
+        {
+          "key": "D",
+          "text": "only good for communication"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Both useful and harmful."
+    },
+    {
+      "questionId": "LIS001",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "1",
+      "topic": "Phone Message",
+      "passageId": "L001",
+      "audioUrl": "/audio/listening/lis_phone_message.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Who is calling John?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Alex"
+        },
+        {
+          "key": "B",
+          "text": "Marina Silva"
+        },
+        {
+          "key": "C",
+          "text": "Old Time Toys"
+        },
+        {
+          "key": "D",
+          "text": "John's colleague"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Marina Silva is calling."
+    },
+    {
+      "questionId": "LIS002",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "1",
+      "topic": "Phone Message",
+      "passageId": "L001",
+      "audioUrl": "/audio/listening/lis_phone_message.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is Marina's company?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Old Time Toys"
+        },
+        {
+          "key": "B",
+          "text": "New Product Company"
+        },
+        {
+          "key": "C",
+          "text": "Alex's company"
+        },
+        {
+          "key": "D",
+          "text": "John's company"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "She works at Old Time Toys."
+    },
+    {
+      "questionId": "LIS003",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "1",
+      "topic": "Phone Message",
+      "passageId": "L001",
+      "audioUrl": "/audio/listening/lis_phone_message.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Why is Marina calling John?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To invite him to a party"
+        },
+        {
+          "key": "B",
+          "text": "To ask for information on new products"
+        },
+        {
+          "key": "C",
+          "text": "To complain about a product"
+        },
+        {
+          "key": "D",
+          "text": "To make an appointment"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "She needs information on new products."
+    },
+    {
+      "questionId": "LIS004",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "1",
+      "topic": "Phone Message",
+      "passageId": "L001",
+      "audioUrl": "/audio/listening/lis_phone_message.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What does Marina want John to send her?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A price list only"
+        },
+        {
+          "key": "B",
+          "text": "A new brochure and price information"
+        },
+        {
+          "key": "C",
+          "text": "A product sample"
+        },
+        {
+          "key": "D",
+          "text": "A contract"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "She wants the brochure and price information."
+    },
+    {
+      "questionId": "LIS005",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "1",
+      "topic": "Phone Message",
+      "passageId": "L001",
+      "audioUrl": "/audio/listening/lis_phone_message.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is Marina's email address?",
+      "options": [
+        {
+          "key": "A",
+          "text": "marina.silva@oldtimetoys.com"
+        },
+        {
+          "key": "B",
+          "text": "marinasilva@old-time-toys.com"
+        },
+        {
+          "key": "C",
+          "text": "marina.silva@old-time-toys.com"
+        },
+        {
+          "key": "D",
+          "text": "marina.silva@oldtimetoys.com"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "marina.silva@old-time-toys.com"
+    },
+    {
+      "questionId": "LIS006",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "2",
+      "topic": "Company Announcement",
+      "passageId": "L002",
+      "audioUrl": "/audio/listening/lis_staff_briefing.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Who is leaving the company?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The speaker"
+        },
+        {
+          "key": "B",
+          "text": "James Watson"
+        },
+        {
+          "key": "C",
+          "text": "The new manager"
+        },
+        {
+          "key": "D",
+          "text": "The receptionist"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "James Watson is leaving."
+    },
+    {
+      "questionId": "LIS007",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "2",
+      "topic": "Company Announcement",
+      "passageId": "L002",
+      "audioUrl": "/audio/listening/lis_staff_briefing.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "When is James Watson leaving?",
+      "options": [
+        {
+          "key": "A",
+          "text": "At the end of this week"
+        },
+        {
+          "key": "B",
+          "text": "At the end of next month"
+        },
+        {
+          "key": "C",
+          "text": "Next year"
+        },
+        {
+          "key": "D",
+          "text": "Tomorrow"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "He is leaving at the end of this week."
+    },
+    {
+      "questionId": "LIS008",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "2",
+      "topic": "Company Announcement",
+      "passageId": "L002",
+      "audioUrl": "/audio/listening/lis_staff_briefing.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Why will the staff car park be closed?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To build a new building"
+        },
+        {
+          "key": "B",
+          "text": "For improvements"
+        },
+        {
+          "key": "C",
+          "text": "Because of bad weather"
+        },
+        {
+          "key": "D",
+          "text": "For staff party"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "It will be closed for improvements."
+    },
+    {
+      "questionId": "LIS009",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "2",
+      "topic": "Company Announcement",
+      "passageId": "L002",
+      "audioUrl": "/audio/listening/lis_staff_briefing.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Where should staff park if they arrive after 8:30 a.m.?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Brown Street car park"
+        },
+        {
+          "key": "B",
+          "text": "The church car park"
+        },
+        {
+          "key": "C",
+          "text": "The main car park"
+        },
+        {
+          "key": "D",
+          "text": "At home"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They should use the church car park."
+    },
+    {
+      "questionId": "LIS010",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "2",
+      "topic": "Company Announcement",
+      "passageId": "L002",
+      "audioUrl": "/audio/listening/lis_staff_briefing.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is the new payment method in the canteen?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Only cash"
+        },
+        {
+          "key": "B",
+          "text": "Cash and credit card"
+        },
+        {
+          "key": "C",
+          "text": "Smartphone or company ID card"
+        },
+        {
+          "key": "D",
+          "text": "Only company ID card"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Cashless system using smartphone or ID card."
+    },
+    {
+      "questionId": "LIS011",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "3",
+      "topic": "Phone Messages",
+      "passageId": "L003",
+      "audioUrl": "/audio/listening/lis_birthday.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Why did the caller thank the listener?",
+      "options": [
+        {
+          "key": "A",
+          "text": "For coming to the party"
+        },
+        {
+          "key": "B",
+          "text": "For the birthday card and message"
+        },
+        {
+          "key": "C",
+          "text": "For helping with the party"
+        },
+        {
+          "key": "D",
+          "text": "For calling back"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "The caller received the birthday card."
+    },
+    {
+      "questionId": "LIS012",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "3",
+      "topic": "Phone Messages",
+      "passageId": "L003",
+      "audioUrl": "/audio/listening/lis_birthday.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Where will the birthday party be held?",
+      "options": [
+        {
+          "key": "A",
+          "text": "At a restaurant"
+        },
+        {
+          "key": "B",
+          "text": "At the caller's house"
+        },
+        {
+          "key": "C",
+          "text": "At her cousin's house"
+        },
+        {
+          "key": "D",
+          "text": "At a hotel"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "At her cousin's house in the countryside."
+    },
+    {
+      "questionId": "LIS013",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "3",
+      "topic": "Phone Messages",
+      "passageId": "L003",
+      "audioUrl": "/audio/listening/lis_birthday.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What special feature does the cousin's house have?",
+      "options": [
+        {
+          "key": "A",
+          "text": "A big garden"
+        },
+        {
+          "key": "B",
+          "text": "A swimming pool"
+        },
+        {
+          "key": "C",
+          "text": "A beautiful view"
+        },
+        {
+          "key": "D",
+          "text": "A large kitchen"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "It has a swimming pool."
+    },
+    {
+      "questionId": "LIS014",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "3",
+      "topic": "Phone Messages",
+      "passageId": "L003",
+      "audioUrl": "/audio/listening/lis_birthday.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "When is the birthday party?",
+      "options": [
+        {
+          "key": "A",
+          "text": "This Saturday"
+        },
+        {
+          "key": "B",
+          "text": "Next Friday"
+        },
+        {
+          "key": "C",
+          "text": "This Friday"
+        },
+        {
+          "key": "D",
+          "text": "Tomorrow"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "This Friday."
+    },
+    {
+      "questionId": "LIS015",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "3",
+      "topic": "Phone Messages",
+      "passageId": "L003",
+      "audioUrl": "/audio/listening/lis_birthday.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "If the listener goes by car, what should they do after exiting the motorway?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn right"
+        },
+        {
+          "key": "B",
+          "text": "Turn left"
+        },
+        {
+          "key": "C",
+          "text": "Go straight"
+        },
+        {
+          "key": "D",
+          "text": "Turn around"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Turn left after exit 13A."
+    },
+    {
+      "questionId": "LIST001",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is the main purpose of the meeting?",
+      "options": [
+        {
+          "key": "A",
+          "text": "To celebrate the project success"
+        },
+        {
+          "key": "B",
+          "text": "To define the timeline for the new project"
+        },
+        {
+          "key": "C",
+          "text": "To choose a new project leader"
+        },
+        {
+          "key": "D",
+          "text": "To discuss team problems"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They are discussing the project timeline."
+    },
+    {
+      "questionId": "LIST002",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Who is the project leader?",
+      "options": [
+        {
+          "key": "A",
+          "text": "David"
+        },
+        {
+          "key": "B",
+          "text": "Emiko"
+        },
+        {
+          "key": "C",
+          "text": "Jani"
+        },
+        {
+          "key": "D",
+          "text": "Carolina"
+        }
+      ],
+      "correctAnswer": "C",
+      "explanation": "Jani is the project leader."
+    },
+    {
+      "questionId": "LIST003",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What does Jani suggest about starting the project?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wait until everything is fully planned"
+        },
+        {
+          "key": "B",
+          "text": "Start Phase One as soon as possible"
+        },
+        {
+          "key": "C",
+          "text": "Cancel Phase One"
+        },
+        {
+          "key": "D",
+          "text": "Only plan, no action"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Start quickly (agile approach)."
+    },
+    {
+      "questionId": "LIST004",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What does \"agile approach\" mean according to Jani?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Plan everything perfectly before starting"
+        },
+        {
+          "key": "B",
+          "text": "Start quickly and adapt as the project goes along"
+        },
+        {
+          "key": "C",
+          "text": "Only focus on Phase One"
+        },
+        {
+          "key": "D",
+          "text": "Work slowly and carefully"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Start quickly and adapt later."
+    },
+    {
+      "questionId": "LIST005",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "Who disagrees with starting Phase One early?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Jani"
+        },
+        {
+          "key": "B",
+          "text": "Emiko"
+        },
+        {
+          "key": "C",
+          "text": "Carolina"
+        },
+        {
+          "key": "D",
+          "text": "David"
+        }
+      ],
+      "correctAnswer": "D",
+      "explanation": "David wants a clear full plan first."
+    },
+    {
+      "questionId": "LIST006",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is Carolina's opinion?",
+      "options": [
+        {
+          "key": "A",
+          "text": "She fully agrees with David"
+        },
+        {
+          "key": "B",
+          "text": "She thinks plans can change and they need to be flexible"
+        },
+        {
+          "key": "C",
+          "text": "She wants to cancel the project"
+        },
+        {
+          "key": "D",
+          "text": "She doesn't care"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "She supports being flexible."
+    },
+    {
+      "questionId": "LIST007",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "How do they finally make the decision?",
+      "options": [
+        {
+          "key": "A",
+          "text": "By voting"
+        },
+        {
+          "key": "B",
+          "text": "They follow Jani's decision"
+        },
+        {
+          "key": "C",
+          "text": "David makes the final decision"
+        },
+        {
+          "key": "D",
+          "text": "They postpone the decision"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They follow the project leader (Jani)."
+    },
+    {
+      "questionId": "LIST008",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What will they do with the later phases of the project?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Stop planning them"
+        },
+        {
+          "key": "B",
+          "text": "Continue planning while starting Phase One"
+        },
+        {
+          "key": "C",
+          "text": "Finish all planning before starting"
+        },
+        {
+          "key": "D",
+          "text": "Give up on later phases"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "They will plan in the background and adapt."
+    },
+    {
+      "questionId": "LIST009",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What is David's final attitude?",
+      "options": [
+        {
+          "key": "A",
+          "text": "He is very angry and refuses"
+        },
+        {
+          "key": "B",
+          "text": "He still disagrees but accepts the majority"
+        },
+        {
+          "key": "C",
+          "text": "He is very happy with the decision"
+        },
+        {
+          "key": "D",
+          "text": "He quits the meeting"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "He accepts the majority decision."
+    },
+    {
+      "questionId": "LIST010",
+      "skill": "listening",
+      "unitId": "LIS",
+      "lessonId": "Test",
+      "topic": "Project Meeting",
+      "passageId": "LTEST",
+      "audioUrl": "/audio/listening/lis_project_meeting.mp3",
+      "questionType": "multiple_choice",
+      "questionText": "What will they add to the schedule later?",
+      "options": [
+        {
+          "key": "A",
+          "text": "More team building activities"
+        },
+        {
+          "key": "B",
+          "text": "Space for additional work due to flexibility"
+        },
+        {
+          "key": "C",
+          "text": "More meetings"
+        },
+        {
+          "key": "D",
+          "text": "A new leader"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Extra time for flexibility."
+    },
+    {
+      "questionId": "WRI001",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "1",
+      "topic": "Self Introduction",
+      "questionType": "writing_prompt",
+      "questionText": "Write a paragraph to introduce yourself. Include your name, age, hometown, and hobbies.",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "50-70",
+      "rubric": "Use simple present tense, basic vocabulary, correct spelling",
+      "sampleAnswer": "(Sample) My name is Lan. I am 16 years old. I live in Hanoi..."
+    },
+    {
+      "questionId": "WRI002",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "1",
+      "topic": "Daily Routine",
+      "questionType": "writing_prompt",
+      "questionText": "Describe your daily routine from morning to evening.",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "60-80",
+      "rubric": "Use Present Simple, time expressions (in the morning, then, after that)",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI003",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "1",
+      "topic": "My Family",
+      "questionType": "writing_prompt",
+      "questionText": "Write about your family. How many people are there? What do they do?",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "50-70",
+      "rubric": "Use \"There is/There are\", family vocabulary",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI007",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "2",
+      "topic": "My Hometown",
+      "questionType": "writing_prompt",
+      "questionText": "Describe your hometown or city. What does it look like? What do people do there?",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Use adjectives, organize ideas clearly",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI008",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "2",
+      "topic": "Favorite Place",
+      "questionType": "writing_prompt",
+      "questionText": "Describe your favorite place to visit (beach, mountain, park, etc.).",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Use sensory words (look, feel, sound, smell)",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI009",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "2",
+      "topic": "A Memorable Day",
+      "questionType": "writing_prompt",
+      "questionText": "Write about a memorable day in your life.",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Use Past Simple, time connectors",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI013",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "3",
+      "topic": "Opinion - Homework",
+      "questionType": "writing_prompt",
+      "questionText": "Do you think students should have homework every day? Why or why not?",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "80-100",
+      "rubric": "Give clear opinion + reasons + conclusion",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRI014",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "3",
+      "topic": "Email Invitation",
+      "questionType": "writing_prompt",
+      "questionText": "Write an email to invite your friend to your birthday party.",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Use correct email format (greeting, body, closing)",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRIT001",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "Test",
+      "topic": "Opinion",
+      "questionType": "writing_prompt",
+      "questionText": "Do you think students should have a lot of homework every day? Why or why not?",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "80-100",
+      "rubric": "Clear opinion + at least 2 reasons + conclusion",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRIT002",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "Test",
+      "topic": "Descriptive",
+      "questionType": "writing_prompt",
+      "questionText": "Describe your favorite place in your city or country. Why do you like it?",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Use adjectives and good organization",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "WRIT003",
+      "skill": "writing",
+      "unitId": "WRI",
+      "lessonId": "Test",
+      "topic": "Email",
+      "questionType": "writing_prompt",
+      "questionText": "Write an email to your foreign friend telling him/her about Vietnamese food.",
+      "options": [],
+      "correctAnswer": "",
+      "explanation": "",
+      "wordLimit": "70-90",
+      "rubric": "Correct email format, polite and clear",
+      "sampleAnswer": ""
+    },
+    {
+      "questionId": "SPE001",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "1",
+      "topic": "Pronunciation",
+      "questionType": "multiple_choice",
+      "questionText": "Word stress refers to ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "which syllable is emphasized"
+        },
+        {
+          "key": "B",
+          "text": "how loud you speak"
+        },
+        {
+          "key": "C",
+          "text": "the speed of speech"
+        },
+        {
+          "key": "D",
+          "text": "spelling"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Word stress is the emphasis placed on a particular syllable in a word."
+    },
+    {
+      "questionId": "SPE002",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "1",
+      "topic": "Pronunciation",
+      "questionType": "multiple_choice",
+      "questionText": "In 'photograph', the stress falls on ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the first syllable"
+        },
+        {
+          "key": "B",
+          "text": "the second syllable"
+        },
+        {
+          "key": "C",
+          "text": "the last syllable"
+        },
+        {
+          "key": "D",
+          "text": "no syllable"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "PHO-to-graph: stress on the first syllable."
+    },
+    {
+      "questionId": "SPE003",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "1",
+      "topic": "Pronunciation",
+      "questionType": "multiple_choice",
+      "questionText": "Intonation refers to ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the rise and fall of the voice"
+        },
+        {
+          "key": "B",
+          "text": "spelling rules"
+        },
+        {
+          "key": "C",
+          "text": "vocabulary size"
+        },
+        {
+          "key": "D",
+          "text": "grammar rules"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Intonation is the melody or pitch pattern of the voice in speech."
+    },
+    {
+      "questionId": "SPE004",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "2",
+      "topic": "Conversation",
+      "questionType": "multiple_choice",
+      "questionText": "A common way to start a conversation in English is ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "'How's it going?'"
+        },
+        {
+          "key": "B",
+          "text": "'Goodbye!'"
+        },
+        {
+          "key": "C",
+          "text": "'I'm leaving.'"
+        },
+        {
+          "key": "D",
+          "text": "Silence"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "'How's it going?' is a friendly, informal greeting."
+    },
+    {
+      "questionId": "SPE005",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "2",
+      "topic": "Conversation",
+      "questionType": "multiple_choice",
+      "questionText": "'Small talk' usually involves ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "deep philosophical issues"
+        },
+        {
+          "key": "B",
+          "text": "light topics like weather or weekend plans"
+        },
+        {
+          "key": "C",
+          "text": "business contracts"
+        },
+        {
+          "key": "D",
+          "text": "personal financial details"
+        }
+      ],
+      "correctAnswer": "B",
+      "explanation": "Small talk uses casual, neutral topics to build rapport."
+    },
+    {
+      "questionId": "SPE006",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "2",
+      "topic": "Conversation",
+      "questionType": "multiple_choice",
+      "questionText": "A polite way to end a conversation is ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "'It was nice talking to you.'"
+        },
+        {
+          "key": "B",
+          "text": "Walking away silently"
+        },
+        {
+          "key": "C",
+          "text": "'You bore me.'"
+        },
+        {
+          "key": "D",
+          "text": "'Stop talking.'"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "'It was nice talking to you' is a friendly, polite closing."
+    },
+    {
+      "questionId": "SPE007",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "3",
+      "topic": "Presentation",
+      "questionType": "multiple_choice",
+      "questionText": "A good presentation opening should ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "grab the audience's attention"
+        },
+        {
+          "key": "B",
+          "text": "be long and detailed"
+        },
+        {
+          "key": "C",
+          "text": "start with an apology"
+        },
+        {
+          "key": "D",
+          "text": "be silent"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "A strong hook engages the audience from the start."
+    },
+    {
+      "questionId": "SPE008",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "3",
+      "topic": "Presentation",
+      "questionType": "multiple_choice",
+      "questionText": "'Signposting language' helps the audience ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "follow the structure of your talk"
+        },
+        {
+          "key": "B",
+          "text": "find the exit"
+        },
+        {
+          "key": "C",
+          "text": "ignore you"
+        },
+        {
+          "key": "D",
+          "text": "translate"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Signposting phrases (like 'Firstly', 'Next', 'In conclusion') guide the listener through your talk."
+    },
+    {
+      "questionId": "SPE009",
+      "skill": "speaking",
+      "unitId": "SPE",
+      "lessonId": "3",
+      "topic": "Presentation",
+      "questionType": "multiple_choice",
+      "questionText": "When presenting, you should make eye contact ___.",
+      "options": [
+        {
+          "key": "A",
+          "text": "with the audience regularly"
+        },
+        {
+          "key": "B",
+          "text": "only with the floor"
+        },
+        {
+          "key": "C",
+          "text": "only with one person the whole time"
+        },
+        {
+          "key": "D",
+          "text": "never"
+        }
+      ],
+      "correctAnswer": "A",
+      "explanation": "Regular eye contact with different audience members builds connection and confidence."
+    }
+  ]
+}
